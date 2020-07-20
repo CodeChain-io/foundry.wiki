@@ -14,4 +14,4 @@ Foundry is a programmable open source blockchain engine.
 
 ## Meeting
 
-[March 2020] (https://github.com/CodeChain-io/foundry/wiki/Meetings)
+[March 2020](https://github.com/CodeChain-io/foundry/wiki/Meetings)
