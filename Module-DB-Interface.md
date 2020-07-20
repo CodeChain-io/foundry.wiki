@@ -32,7 +32,7 @@ pub trait DbContext {
     - Revert a module state back to the last check point
     - Called when runtime errors occur during a transaction execution
 
-## Inner DB subspace(ModuleLevelState)
+## SubStorageAccess (DB seen from Module)
 
 - DB subspace for modules are created by key-prefixing in a merkle-trie
     - `set` and `get` calculate actual db key(address) by prefixing after hashing
