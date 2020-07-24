@@ -7,6 +7,7 @@ Foundry is a programmable open source blockchain engine.
 ### Consensus
 
 ### Module System
+- [The Inter Module Reference System](https://github.com/CodeChain-io/foundry/wiki/The-Inter-Module-Reference-System)
 - [Validator Interface](https://github.com/CodeChain-io/foundry/wiki/Validator-Interface-requirements)
 - [Validator Interface Requirements](https://github.com/CodeChain-io/foundry/wiki/Validator-Interface-requirements)
 - [Interface Description](https://github.com/CodeChain-io/foundry/wiki/Interface-Description)
