@@ -1,0 +1,6 @@
+- How/When/What to merge into `master` from `timestamp`?
+- How to setup a network?
+- How to test the network?
+- Do we need a JS SDK?
+- When/How to https://github.com/CodeChain-io/foundry/issues/512 ?
+- What is our next goal?
